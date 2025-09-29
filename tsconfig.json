@@ -26,10 +26,10 @@
     "outDir": "dist",
     "sourceMap": true,
     "inlineSources": true,
-    "target": "es5",
+    "target": "es2022",
     "skipLibCheck": true,
     "lib": [
-      "es2015",
+      "es2022",
       "dom"
     ]
   },
