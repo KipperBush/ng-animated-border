@@ -170,5 +170,7 @@
       }
     }
   },
-  "defaultProject": "animated-border"
+  "cli": {
+    "analytics": false
+  },
 }
